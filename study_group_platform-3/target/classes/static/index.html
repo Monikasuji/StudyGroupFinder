@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sign In / Sign Up</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;800&display=swap" rel="stylesheet">
+	<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container" id="container">
+        <div class="form-container sign-up-container">
+            <form id="signupForm">
+                <h1>Create Account</h1>
+                <input type="text" id="signupName" placeholder="Name" required />
+                <input type="email" id="signupEmail" placeholder="Email" required />
+                
+                <input type="password" id="password" placeholder="Password" required />
+                <div id="passwordError" class="error-message"></div>
+                <div id="strengthText" class="strength"></div>
+
+                <input type="password" id="confirmPassword" placeholder="Confirm Password" required />
+                <div id="confirmError" class="error-message"></div>
+
+                <input type="text" id="university" placeholder="University Name" required />
+                <input type="number" id="passingYear" placeholder="Passing Year" min="1900" max="2100" required />
+
+                <button type="submit">Sign Up</button>
+            </form>
+        </div>
+
+        <div class="form-container sign-in-container">
+            <form id="signinForm">
+                <h1>Sign In</h1>
+                <input type="email" placeholder="Email" required />
+                <input type="password" placeholder="Password" required />
+                <a href="#" class="forgot-link">Forgot Password?</a>
+                <button type="submit">Sign In</button>
+            </form>
+        </div>
+
+        <div class="overlay-container">
+            <div class="overlay">
+                <div class="overlay-panel overlay-left">
+                    <div class="bottom-content">
+                        <h1> Welcome Back <br> Your Seat Is Waiting!</h1>
+                        <button class="ghost" id="signIn">Sign In</button>
+                    </div>
+                </div>
+                <div class="overlay-panel overlay-right">
+                    <h1>Pull Up a Chair, Join Us!</h1>
+                    <button class="ghost" id="signUp">Sign Up</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

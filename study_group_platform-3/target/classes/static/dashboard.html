@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyConnect Dashboard</title>
+    
+	<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="nav-overlay"></div>
+    <div class="nav-content">
+        <div class="nav-left"></div> 
+        <div class="nav-right">
+            <span class="username">Welcome, <span id="navUser"></span></span>
+            <button class="logout-btn" id="logoutBtn">Logout</button>
+        </div>
+    </div>
+</header>
+
+<div class="dashboard-wrapper">
+    <aside class="sidebar">
+        <div class="sidebar-profile">
+            <div class="profile-pic-container">
+                <div class="profile-pic">
+                    <i class="fas fa-user-graduate"></i>
+                </div>
+                <button class="edit-profile-btn" title="Edit Profile" id="editProfileBtn">
+                    <i class="fas fa-pencil-alt"></i>
+                </button>
+            </div>
+            <h3 id="sideUser"></h3> 
+            <span class="role">Student</span>
+        </div>
+
+        <ul class="sidebar-menu">
+            <li class="active">
+                <a href="dashboard.html"><i class="fas fa-th-large"></i> Dashboard</a>
+            </li>
+            <li><a href="course.html"><i class="fas fa-book"></i> Courses</a></li>
+            <li><a href="group.html"><i class="fas fa-users"></i> Groups</a></li>
+            
+        </ul>
+    </aside>
+
+    <main class="main-content">
+        <div class="content-header">
+            <h1>My Courses</h1>
+            <p>Continue where you left off.</p>
+        </div>
+          
+		<div class="course-grid" id="myCoursesGrid">
+		        </div>
+        
+
+        <div class="social-row">
+            <div class="social-section">
+                <div class="content-header"><h2>Joined Groups</h2></div>
+                <div class="list-container">
+                    <div class="list-item">
+                        <div class="item-icon group-bg">🚀</div>
+                        <div class="item-details">
+                            <h4>Frontend Ninjas</h4>
+                            <p>12 Active Members</p>
+                        </div>
+                        <button class="btn-sm">Enter</button>
+                    </div>
+					<div class="list-item">
+					                    <div class="item-icon group-bg">🐍</div>
+					                    <div class="item-details">
+					                        <h4>Python Study Circle</h4>
+					                        <p>8 Active Members</p>
+					                    </div>
+					                    <button class="btn-sm">Enter</button>
+					                </div>
+					            </div>
+					        </div>
+							<div class="social-section">
+							            <div class="content-header">
+							                <h2>Suggested Peers</h2>
+							            </div>
+							            <div class="list-container">
+							                <div class="list-item">
+							                    <div class="item-icon peer-bg"><i class="fas fa-user"></i></div>
+							                    <div class="item-details">
+							                        <h4>Alex Rivera</h4>
+							                        <p>Matching: UI/UX Design</p>
+							                    </div>
+							                    <button class="btn-sm secondary">Connect</button>
+							                </div>
+							                <div class="list-item">
+							                    <div class="item-icon peer-bg"><i class="fas fa-user"></i></div>
+							                    <div class="item-details">
+							                        <h4>Sarah Chen</h4>
+							                        <p>Matching: Web Dev</p>
+							                    </div>
+							                    <button class="btn-sm secondary">Connect</button>
+							                </div>
+
+                </div>
+            </div>
+        </div>
+    </main>
+</div>
+
+<script src="dashboard.js"></script>
+
+</body>
+</html>

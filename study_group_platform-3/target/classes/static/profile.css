@@ -1,0 +1,138 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Montserrat', sans-serif;
+    background: #f6f5f7;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.profile-container {
+    background: #fff;
+    width: 450px;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    position: relative;
+}
+
+.back-link {
+    text-decoration: none;
+    color: #FF4B2B;
+    font-size: 14px;
+    font-weight: 700;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 15px;
+    transition: transform 0.2s ease;
+}
+
+.back-link:hover {
+    transform: translateX(-3px);
+    color: #e03a1b;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #333;
+    font-weight: 700;
+}
+
+.profile-pic-section {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.profile-pic-section img {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+    border: 3px solid #FF4B2B;
+    padding: 3px;
+    background: #fff;
+}
+
+input[type="file"] {
+    display: block;
+    margin: 0 auto;
+    font-size: 12px;
+    color: #666;
+}
+
+label {
+    font-size: 13px;
+    font-weight: 700;
+    color: #444;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="number"] {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0 20px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    background: #fcfcfc;
+    font-family: inherit;
+    transition: border-color 0.2s;
+}
+
+input:focus {
+    outline: none;
+    border-color: #FF4B2B;
+    background: #fff;
+}
+
+/* IMPROVED: Stronger visual cues for readonly fields */
+input[readonly], input:disabled {
+    background-color: #f0f0f0 !important;
+    color: #888 !important;
+    cursor: not-allowed;
+    border: 1px solid #ddd !important;
+}
+
+input[readonly]:focus {
+    border-color: #ddd !important;
+    box-shadow: none !important;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    background: #FF4B2B;
+    border: none;
+    color: white;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+    margin-top: 10px;
+}
+
+button:hover {
+    background: #e03a1b;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(255, 75, 43, 0.3);
+}
+
+.success-message {
+    text-align: center;
+    color: #28a745;
+    margin-top: 15px;
+    font-weight: 600;
+    font-size: 14px;
+}

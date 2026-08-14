@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyConnect - Explore Courses</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="course.css">
+</head>
+<body>
+
+	<header class="navbar">
+	    <div class="nav-overlay"></div>
+	    <div class="nav-content">
+	        <div class="nav-left"></div> 
+	        <div class="nav-right">
+	            <span class="username">Hey, <span id="navUser"></span></span>
+
+	        </div>
+	    </div>
+	</header>
+
+<div class="dashboard-wrapper">
+    <aside class="sidebar">
+        <div class="sidebar-profile">
+            <div class="profile-pic-container">
+                <div class="profile-pic">
+                    <i class="fas fa-user-graduate"></i>
+                </div>
+                <button class="edit-profile-btn" title="Edit Profile">
+                    <i class="fas fa-pencil-alt"></i>
+                </button>
+            </div>
+			<h3 id="sideUser"></h3> 
+            <span class="role">Student</span>
+        </div>
+
+        <ul class="sidebar-menu">
+            <li>
+                <a href="dashboard.html"><i class="fas fa-th-large"></i> Dashboard</a>
+            </li>
+            <li class="active">
+                <a href="course.html"><i class="fas fa-book"></i> Courses</a>
+            </li>
+            <li>
+                <a href="group.html"><i class="fas fa-users"></i> Groups</a>
+            </li>
+            
+        </ul>
+    </aside>
+
+    <main class="main-content">
+        <div class="content-header">
+            <h1>Explore All Courses</h1>
+            <p>Find a new skill and enroll for free.</p>
+            
+            <div class="search-container">
+                <div class="search-box">
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="courseSearch" placeholder="Search for a course...">
+                </div>
+                  <select class="filter-dropdown" id="categoryFilter">
+    <option value="all">All Categories</option>
+    <option value="Development">Development</option>
+    <option value="Data">Data & SQL</option>
+    <option value="Office">Office & Productivity</option>
+    <option value="AI">AI & Cloud</option>
+</select>         </div>
+        </div>
+		<div class="course-grid" id="courseGrid">
+		    </div>
+        
+    </main>
+</div>
+
+<script src="course.js"></script>
+</body>
+</html>
